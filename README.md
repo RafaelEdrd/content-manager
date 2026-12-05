@@ -1,5 +1,7 @@
 ﻿# Content Manager
 
+[![CI](https://github.com/RafaelEdrd/content-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/RafaelEdrd/content-manager/actions/workflows/ci.yml)
+
 A lightweight editorial content management system built with PHP 8.3 and MySQL 8.
 
 Content Manager provides an administrative interface for creating, reviewing, versioning and publishing website content without depending on a third-party CMS or a complex framework.
